@@ -13,12 +13,22 @@ I have taught mathematics at universities in Sweden, Hong Kong and China, includ
 
 ### Chalmers University of Technology
 
+- [**MVE720 Matematik, del D**](https://www.chalmers.se/utbildning/dina-studier/hitta-kurs-och-programplaner/kursplaner/MVE720/?acYear=2026/2027), 2026–2027.
+
+- [**L3MA11 Matematik 1 för lärare åk F-3**](https://www.gu.se/studera/hitta-utbildning/matematik-1-for-larare-ak-f-3-l3ma11/kursplan/6f6a46fc-69ce-11ef-8528-b9857ed1423e), 2026–2027.
+
+- [**L931MA Verksamhetsförlagd utbildning 3 för lärare åk 7-9 i matematik**](https://www.gu.se/studera/hitta-utbildning/verksamhetsforlagd-utbildning-3-for-larare-ak-7-9-i-matematik-l931ma/kursplan/ec1acbd2-b263-11ef-935c-a4329748411f), 2026–2027.
+
+- [**MVE655 Flervariabelanalys**](https://www.chalmers.se/utbildning/dina-studier/hitta-kurs-och-programplaner/kursplaner/MVE655/?acYear=2026/2027), 2026–2027.
+
 - [**MVE375 Matematik, undervisning och bedömning**](https://www.chalmers.se/utbildning/dina-studier/hitta-kurs-och-programplaner/kursplaner/MVE375/?acYear=2026/2027), 2026–2027.
 
 
 ## Selected Teaching Notes
 
 ### Calculus
+
+- [**Flervariabelanalys**]([https://wanminliu.github.io/KTH/Derivator/Derivator.html](https://wanminliu.github.io/Chalmers/MVE655HT26_Flervariabelanalys.pdf))
 
 - [**Derivator**](https://wanminliu.github.io/KTH/Derivator/Derivator.html) ([PDF](https://wanminliu.github.io/KTH/Derivator/Derivator.pdf))
 

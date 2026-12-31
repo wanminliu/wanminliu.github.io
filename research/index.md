@@ -4,7 +4,9 @@ Back to [**homepage**](https://wanminliu.github.io)
 
 ### Papers
 
-- [Mu-Lin Li](https://grzy.hnu.edu.cn/site/index/limulin),  ——, _[The limits of Kähler manifolds under holomorphic deformations](https://wanminliu.github.io/doc/LL/2406.14076v2.html)_, [arXiv:2406.14076 [math.AG]](https://arxiv.org/abs/2406.14076), 12 pages, to appear in *Acta Mathematica Sinica, English Series*.
+- [Wei-Ping Li](https://www.math.hkust.edu.hk/people/faculty/profile/mawpli/),  ——, Zhongyi Shi, _[The Göttsche-Mellit Conjecture via Wall-Crossing](https://arxiv.org/pdf/2612.46717)_, 26 pages, [arXiv:2612.46717 [math.AG]](https://arxiv.org/abs/2612.46717).
+
+- [Mu-Lin Li](https://grzy.hnu.edu.cn/site/index/limulin),  ——, _[The limits of Kähler manifolds under holomorphic deformations](https://link.springer.com/article/10.1007/s10114-026-5344-x)_, 12 pages, to appear in *Acta Mathematica Sinica, English Series*. See also [arXiv:2406.14076 [math.AG]](https://arxiv.org/abs/2406.14076).
 
 - ——, [Jason Lo](https://sites.google.com/site/chiehcjlo/home), [Cristian Martinez](https://sites.google.com/site/cristianmathinez/home), _[Fourier-Mukai transforms and stable sheaves on Weierstrass elliptic surfaces](https://link.springer.com/article/10.1007/s00574-024-00422-7)_, *Bulletin of the Brazilian Mathematical Society, New Series*, Vol. 55, article number 47, (2024). See also [DOI](https://doi.org/10.1007/s00574-024-00422-7) or [arXiv:1910.02477 [math.AG]](https://arxiv.org/abs/1910.02477).
 
