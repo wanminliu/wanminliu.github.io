@@ -26,7 +26,7 @@ I have taught mathematics at universities in Sweden, Hong Kong and China, includ
 
 ## Selected Teaching Notes
 
-- [Matematik för nyfikna lärare - Perspektiv på gymnasiets matematik](https://wanminliu.github.io/Chalmers/MVE655HT26_Flervariabelanalys.pdf)
+- [Matematik för nyfikna lärare - Perspektiv på gymnasiets matematik](https://wanminliu.github.io/Chalmers/Matematik%20f%C3%B6r%20nyfikna%20l%C3%A4rare%20-%20Perspektiv%20p%C3%A5%20gymnasiets%20matematik.pdf)
 
 ### Calculus
 
