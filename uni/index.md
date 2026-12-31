@@ -26,9 +26,11 @@ I have taught mathematics at universities in Sweden, Hong Kong and China, includ
 
 ## Selected Teaching Notes
 
+- [Matematik för nyfikna lärare - Perspektiv på gymnasiets matematik](https://wanminliu.github.io/Chalmers/MVE655HT26_Flervariabelanalys.pdf)
+
 ### Calculus
 
-- [**Flervariabelanalys**]([https://wanminliu.github.io/KTH/Derivator/Derivator.html](https://wanminliu.github.io/Chalmers/MVE655HT26_Flervariabelanalys.pdf))
+- [**Flervariabelanalys**](https://wanminliu.github.io/Chalmers/MVE655HT26_Flervariabelanalys.pdf)
 
 - [**Derivator**](https://wanminliu.github.io/KTH/Derivator/Derivator.html) ([PDF](https://wanminliu.github.io/KTH/Derivator/Derivator.pdf))
 
